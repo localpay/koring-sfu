@@ -1,0 +1,1 @@
+{"name":"koring-sfu","version":"3.3.0","private":true,"type":"module","scripts":{"test":"node --test test/*.test.mjs","deploy":"wrangler deploy"},"engines":{"node":">=22"},"devDependencies":{"wrangler":"^4.0.0"}}

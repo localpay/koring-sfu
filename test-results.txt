@@ -1,0 +1,16 @@
+✔ browser media controller uses only one upstream and one downstream PC with five remote peers (16.081954ms)
+✔ maximum six approved; pending cannot see roster or publish (4.973449ms)
+✔ publish, discover, subscribe, answer and forced cleanup (2.521977ms)
+✔ no direct SDP/ICE relay; authorization and room lock (0.573453ms)
+✔ collaboration share and follow, no remote control; lease expiration (0.867607ms)
+✔ one-time media ticket, expiry and revoked member (0.316407ms)
+✔ SFU rate limit and forced close retry retention (5.882356ms)
+✔ Worker HTTP API: secrets required, serialized approval, health and plan (35.63833ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 265.605194
